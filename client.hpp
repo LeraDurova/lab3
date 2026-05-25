@@ -1,0 +1,1 @@
+#pragma oncevoid run_client(const char* host, unsigned short port, bool task4_mode = false);
